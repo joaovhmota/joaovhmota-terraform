@@ -4,5 +4,6 @@ output "all" {
     github_repository.joaovhmota_terraform.id,
     github_repository.joaovhmota.id,
     github_repository.nyx.id,
+    github_repository.mig.id,
   ])
 }
